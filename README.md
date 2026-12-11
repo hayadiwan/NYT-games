@@ -1,6 +1,6 @@
 # NYT Mini Games (SwiftUI)
 
-A collection of four classic daily word and logic puzzles—**Wordle**, **Connections**, **Strands**, and **The Mini Crossword**—built natively in Swift and SwiftUI. Originally created as a custom birthday gift app, it features custom puzzles, tailored clues, and an interactive game-selection hub.
+A collection of four classic daily word and logic puzzles—**Wordle**, **Connections**, **Strands**, and **The Mini Crossword**—built natively in Swift and SwiftUI. Originally created as a custom birthday gift app, it features custom puzzles, tailored clues, and an interactive game-selection hub. README.md was written using Gemini, but nothing else was.
 
 ---
 
